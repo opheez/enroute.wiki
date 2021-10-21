@@ -20,7 +20,7 @@ stops: [
  {
   city: <string>,
   country: <string>,
-  duration: <number> (in seconds) ,
+  secondsElapsed: <number> (in seconds),
   lat: <number>,
   lng: <number>,
   state: <string>
